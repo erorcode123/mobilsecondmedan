@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MobilSecondMedan | Dealer Mobil Bekas Medan</title>
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: Arial, sans-serif; background:#0f0f10; color:white;}
+
+    .container {width:90%; max-width:1100px; margin:auto;}
+
+    header {
+      position:fixed; top:0; width:100%;
+      background:#0f0f10; padding:15px 0;
+      border-bottom:1px solid #222; z-index:10;
+    }
+
+    .nav {display:flex; justify-content:space-between; align-items:center;}
+    .logo {font-weight:bold; font-size:20px;}
+    .menu a {margin-left:20px; color:#ccc; text-decoration:none;}
+    .menu a:hover {color:#ff6a00;}
+
+    .btn {
+      background:#ff6a00; padding:12px 20px;
+      border-radius:30px; font-weight:bold;
+      text-decoration:none; color:white;
+      display:inline-block;
+    }
+
+    .hero {
+      padding:120px 0 80px;
+      display:grid; grid-template-columns:1fr 1fr;
+      gap:40px; align-items:center;
+    }
+
+    h1 {font-size:50px; margin-bottom:20px;}
+    .subtitle {color:#bbb; margin-bottom:25px;}
+
+    .hero img {
+      width:100%; border-radius:20px;
+    }
+
+    section {padding:80px 0;}
+
+    .section-title {
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .grid-3 {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+    }
+
+    .card {
+      background:#1a1a1c;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    .card img {
+      border-radius:10px;
+      margin-bottom:10px;
+    }
+
+    .price {
+      color:#ff6a00;
+      font-weight:bold;
+    }
+
+    .process {
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:20px;
+      text-align:center;
+    }
+
+    .process div {
+      background:#1a1a1c;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    iframe {
+      width:100%;
+      height:350px;
+      border:none;
+      border-radius:20px;
+    }
+
+    footer {
+      padding:30px 0;
+      border-top:1px solid #222;
+      text-align:center;
+      color:#888;
+    }
+
+    .whatsapp {
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      padding:15px 20px;
+      border-radius:30px;
+      font-weight:bold;
+      color:white;
+      text-decoration:none;
+    }
+
+    @media(max-width:900px){
+      .hero {grid-template-columns:1fr;}
+      .grid-3 {grid-template-columns:1fr;}
+      .process {grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">MobilSecondMedan</div>
+    <div class="menu">
+      <a href="#stok">Stok</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#lokasi">Lokasi</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero container">
+  <div>
+    <h1>Mobil Bekas Berkualitas di Medan</h1>
+    <p class="subtitle">
+      Jual beli mobil second terpercaya. Bisa kredit, tukar tambah, dan proses cepat.
+    </p>
+
+    <a class="btn" href="https://wa.me/6285156074404?text=Halo%20MobilSecondMedan,%20saya%20mau%20tanya%20stok%20mobil">
+      Chat WhatsApp
+    </a>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+</section>
+
+<section id="stok">
+  <div class="container">
+    <div class="section-title">
+      <h2>Stok Mobil</h2>
+      <p class="subtitle">Beberapa unit tersedia</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+        <h3>Toyota Avanza 2020</h3>
+        <p class="price">Rp 150.000.000</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6">
+        <h3>Honda Brio 2021</h3>
+        <p class="price">Rp 170.000.000</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+        <h3>Mitsubishi Pajero</h3>
+        <p class="price">Rp 450.000.000</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="layanan">
+  <div class="container">
+    <div class="section-title">
+      <h2>Layanan Kami</h2>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">Jual Mobil Bekas</div>
+      <div class="card">Tukar Tambah</div>
+      <div class="card">Kredit Mobil</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Cara Pembelian</h2>
+    </div>
+
+    <div class="process">
+      <div>Pilih Mobil</div>
+      <div>Konsultasi</div>
+      <div>Proses Kredit / Cash</div>
+      <div>Mobil Siap Dibawa</div>
+    </div>
+  </div>
+</section>
+
+<section id="lokasi">
+  <div class="container">
+    <div class="section-title">
+      <h2>Lokasi Kami</h2>
+    </div>
+
+    <iframe src="https://www.google.com/maps?q=Mobil+Second+Medan+(CANGKIR)&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 MobilSecondMedan</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/6285156074404">
+  Chat WA
+</a>
+
+</body>
+</html>
